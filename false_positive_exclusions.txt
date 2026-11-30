@@ -2,6 +2,8 @@ Airliners
 AniWorld
 Apple Developer
 Apple Discussions
+Archive.org
+BabyRu
 Chatujme.cz
 Codolio
 Discord.bio
@@ -15,7 +17,6 @@ Instapaper
 Linktree
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -35,7 +36,6 @@ Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
-eintracht
 fixya
 igromania
 interpals
