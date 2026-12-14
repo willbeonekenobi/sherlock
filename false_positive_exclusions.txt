@@ -18,6 +18,7 @@ Linktree
 Memrise
 ObservableHQ
 Odysee
+Outgress
 PCGamer
 Rarible
 Realmeye
