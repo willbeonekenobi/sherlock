@@ -4,7 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
 Blogger
 Championat
 Chatujme.cz
@@ -12,6 +11,7 @@ Codolio
 DeviantArt
 Discord.bio
 GaiaOnline
+GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
@@ -30,11 +30,11 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Strava
+Trakt
 TryHackMe
-Velog
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -46,3 +46,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
